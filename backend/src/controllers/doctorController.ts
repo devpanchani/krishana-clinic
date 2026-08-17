@@ -367,7 +367,7 @@ export const saveConsultation = async (req: Request, res: Response): Promise<voi
         symptoms,
         durationOfSymptoms: durationOfSymptoms ?? '',
         diagnosis,
-        prescribedMedicines,
+        prescribedMedicines: prescribedMedicines as any,
         doctorNotes:        doctorNotes ?? '',
         followUpDate:       followUpDate ? new Date(followUpDate).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }) : '',
       });
