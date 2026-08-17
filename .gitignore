@@ -1,13 +1,11 @@
-# Dependencies
+# Private project — only ignore generated/bulky files
+# node_modules and build outputs are excluded to keep repo size manageable
+
+# Dependencies (can be reinstalled with npm install)
 node_modules/
 dist/
 
-# Environment variables — NEVER commit these
-.env
-.env.local
-.env.production
-
-# Build output
+# Build output (auto-generated)
 build/
 .next/
 out/
@@ -16,13 +14,9 @@ out/
 *.log
 npm-debug.log*
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/
-.idea/
-
-# Prisma
+# Prisma local dev db
 prisma/dev.db
