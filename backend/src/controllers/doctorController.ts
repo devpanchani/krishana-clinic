@@ -344,7 +344,7 @@ export const saveConsultation = async (req: Request, res: Response): Promise<voi
         durationOfSymptoms: durationOfSymptoms ?? null,
         currentMedicines:   currentMedicines ?? null,
         diagnosis,
-        prescribedMedicines,
+        prescribedMedicines: prescribedMedicines as any,
         doctorNotes: doctorNotes ?? null,
         followUpDate: followUpDate ? new Date(followUpDate) : null,
       },

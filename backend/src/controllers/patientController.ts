@@ -108,7 +108,7 @@ export const addAddress = async (req: Request, res: Response): Promise<void> => 
     const isDefault = count === 0;
 
     const address = await prisma.address.create({
-      data: { userId, isDefault, ...parsed.data },
+      data: { userId, isDefault, ...parsed.data } as any,
     });
 
     res.status(201).json({ success: true, message: 'Address added', data: address });

@@ -122,7 +122,7 @@ export const createProduct = async (req: Request, res: Response): Promise<void> 
       return;
     }
 
-    const product = await prisma.product.create({ data: parsed.data });
+    const product = await prisma.product.create({ data: parsed.data as any });
     res.status(201).json({ success: true, message: 'Product created', data: product });
   } catch (err: any) {
     if (err.code === 'P2002') {
@@ -145,7 +145,7 @@ export const updateProduct = async (req: Request, res: Response): Promise<void> 
 
     const product = await prisma.product.update({
       where: { id: req.params.id },
-      data: parsed.data,
+      data: parsed.data as any,
     });
 
     res.json({ success: true, message: 'Product updated', data: product });
