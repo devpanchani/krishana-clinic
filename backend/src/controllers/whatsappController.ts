@@ -3,7 +3,8 @@
 // POST /api/whatsapp/webhook → Incoming message handler with routing
 
 import { Request, Response } from 'express';
-import { sendTextMessage, sendButtonMessage } from '../services/whatsappService';
+import { sendTextMessage } from '../services/whatsappService';
+
 
 // ─── Clinic URLs ──────────────────────────────────────────────────────────────
 const BASE_URL = process.env.FRONTEND_URL || 'https://krishnaayurved.in';
